@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass | Dashboard</title>
+    <link rel="stylesheet" href="style.css?v=7">
+    <script src="script.js?v=4" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Career Compass</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="quiz.html">Discover Yourself</a>
+            <a href="explore.html">Explore Careers</a>
+            <a href="compare.html">Compare Careers</a>
+            <a href="pathways.html">Career Pathways</a>
+            <a href="resources.html">Resources</a>
+            <a href="dashboard.html" class="active">My Dashboard</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero">
+        <p class="subtitle">MY DASHBOARD</p>
+        <h1>Track your career exploration journey.</h1>
+        <p>Your saved careers, explored paths and next steps are all in one place.</p>
+    </section>
+
+    <section class="dashboard-layout">
+        <div class="dashboard-panel">
+            <h2>Saved Careers</h2>
+            <ul id="savedCareerList" class="dashboard-list"></ul>
+        </div>
+
+        <div class="dashboard-panel">
+            <h2>Recent Insights</h2>
+            <div id="assessmentSummary" class="summary-grid"></div>
+        </div>
+
+        <div class="dashboard-panel wide-panel">
+            <h2>Recommended Next Steps</h2>
+            <ul id="recentCareerList" class="mini-list"></ul>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Career Compass | Your Future, Your Direction</p>
+</footer>
+
+</body>
+</html>

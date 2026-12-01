@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass | Compare Careers</title>
+    <link rel="stylesheet" href="style.css?v=7">
+    <script src="script.js?v=4" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Career Compass</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="quiz.html">Discover Yourself</a>
+            <a href="explore.html">Explore Careers</a>
+            <a href="compare.html" class="active">Compare Careers</a>
+            <a href="pathways.html">Career Pathways</a>
+            <a href="resources.html">Resources</a>
+            <a href="dashboard.html">My Dashboard</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero compare-hero">
+        <p class="subtitle">COMPARE CAREER PATHS</p>
+        <h1>Compare the paths you’re considering.</h1>
+        <p>Look at the skills, training, work settings and trade-offs behind each option.</p>
+    </section>
+
+    <section class="compare-section">
+        <div class="compare-picker-panel">
+            <div class="compare-picker-heading">
+                <div>
+                    <p class="subtitle">BUILD YOUR SHORTLIST</p>
+                    <h2>Choose up to three careers</h2>
+                </div>
+                <p>Select at least one option. Add a second or third to compare them side by side.</p>
+            </div>
+            <div class="compare-controls">
+                <div class="compare-control">
+                    <label for="compareCareerOne">Career option 1</label>
+                    <select class="compare-select" id="compareCareerOne" data-index="0">
+                        <option value="">Choose a career</option>
+                        <option value="software-developer">Software Developer</option>
+                        <option value="data-analyst">Data Analyst</option>
+                        <option value="cybersecurity-analyst">Cybersecurity Analyst</option>
+                        <option value="ui-ux-designer">UI/UX Designer</option>
+                        <option value="graphic-designer">Graphic Designer</option>
+                        <option value="doctor">Doctor</option>
+                        <option value="nurse">Nurse</option>
+                        <option value="business-manager">Business Manager</option>
+                        <option value="teacher">Teacher</option>
+                        <option value="lawyer">Lawyer</option>
+                        <option value="content-creator">Content Creator</option>
+                        <option value="photographer">Photographer</option>
+                    </select>
+                </div>
+                <div class="compare-control">
+                    <label for="compareCareerTwo">Career option 2</label>
+                    <select class="compare-select" id="compareCareerTwo" data-index="1">
+                        <option value="">Choose a career</option>
+                        <option value="software-developer">Software Developer</option>
+                        <option value="data-analyst">Data Analyst</option>
+                        <option value="cybersecurity-analyst">Cybersecurity Analyst</option>
+                        <option value="ui-ux-designer">UI/UX Designer</option>
+                        <option value="graphic-designer">Graphic Designer</option>
+                        <option value="doctor">Doctor</option>
+                        <option value="nurse">Nurse</option>
+                        <option value="business-manager">Business Manager</option>
+                        <option value="teacher">Teacher</option>
+                        <option value="lawyer">Lawyer</option>
+                        <option value="content-creator">Content Creator</option>
+                        <option value="photographer">Photographer</option>
+                    </select>
+                </div>
+                <div class="compare-control">
+                    <label for="compareCareerThree">Career option 3 <span>Optional</span></label>
+                    <select class="compare-select" id="compareCareerThree" data-index="2">
+                        <option value="">Choose a career</option>
+                        <option value="software-developer">Software Developer</option>
+                        <option value="data-analyst">Data Analyst</option>
+                        <option value="cybersecurity-analyst">Cybersecurity Analyst</option>
+                        <option value="ui-ux-designer">UI/UX Designer</option>
+                        <option value="graphic-designer">Graphic Designer</option>
+                        <option value="doctor">Doctor</option>
+                        <option value="nurse">Nurse</option>
+                        <option value="business-manager">Business Manager</option>
+                        <option value="teacher">Teacher</option>
+                        <option value="lawyer">Lawyer</option>
+                        <option value="content-creator">Content Creator</option>
+                        <option value="photographer">Photographer</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div id="comparisonGrid" class="career-comparison-grid" aria-live="polite"></div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Career Compass | Your Future, Your Direction</p>
+</footer>
+
+</body>
+</html>

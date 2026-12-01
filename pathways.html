@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass | Career Pathways</title>
+    <link rel="stylesheet" href="style.css?v=8">
+    <script src="script.js?v=4" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Career Compass</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="quiz.html">Discover Yourself</a>
+            <a href="explore.html">Explore Careers</a>
+            <a href="compare.html">Compare Careers</a>
+            <a href="pathways.html" class="active">Career Pathways</a>
+            <a href="resources.html">Resources</a>
+            <a href="dashboard.html">My Dashboard</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero pathways-hero">
+        <p class="subtitle">CAREER PATHWAY EXPLORER</p>
+        <h1>Turn interest into an achievable route forward.</h1>
+        <p>Explore educational paths, important milestones and the practical steps that can help students move from curiosity to career readiness.</p>
+    </section>
+
+    <aside class="career-info-note" role="note">
+        Pathways are examples, not fixed requirements. Admission rules, approved programmes and licensing steps can change; confirm details with the official authorities listed in <a href="resources.html">Resources</a>.
+    </aside>
+
+    <section class="phase-two-section">
+        <div class="feature-panel">
+            <h2>Career Pathway Explorer</h2>
+            <div class="selector-row">
+                <select id="pathwayCareer">
+                    <option value="software-developer">Software Developer</option>
+                    <option value="data-analyst">Data Analyst</option>
+                    <option value="ui-ux-designer">UI/UX Designer</option>
+                    <option value="doctor">Doctor</option>
+                    <option value="business-manager">Business Manager</option>
+                    <option value="teacher">Teacher</option>
+                    <option value="lawyer">Lawyer</option>
+                    <option value="content-creator">Content Creator</option>
+                    <option value="photographer">Photographer</option>
+                </select>
+            </div>
+            <div id="pathwayDetails"></div>
+        </div>
+    </section>
+
+    <section class="phase-two-section">
+        <div class="feature-panel">
+            <h2>Beyond the Obvious</h2>
+            <p class="panel-copy">Discover interdisciplinary careers that combine different strengths and interests.</p>
+            <div id="beyondGrid" class="beyond-grid"></div>
+        </div>
+    </section>
+
+    <section class="phase-two-section">
+        <div class="feature-panel">
+            <h2>Skill Gap Analyzer</h2>
+            <div class="selector-row">
+                <select id="skillGapCareer">
+                    <option value="ui-ux-designer">UI/UX Designer</option>
+                    <option value="software-developer">Software Developer</option>
+                    <option value="doctor">Doctor</option>
+                    <option value="business-manager">Business Manager</option>
+                </select>
+            </div>
+            <div id="skillGapForm"></div>
+        </div>
+    </section>
+
+    <section class="phase-two-section">
+        <div class="feature-panel">
+            <h2>Career Scenario Simulator</h2>
+            <div class="selector-row">
+                <select id="scenarioSelect">
+                    <option value="ux-designer">UX Designer</option>
+                    <option value="business-analyst">Business Analyst</option>
+                    <option value="journalist">Journalist</option>
+                </select>
+            </div>
+            <div id="scenarioTask"></div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Career Compass | Your Future, Your Direction</p>
+</footer>
+
+</body>
+</html>
